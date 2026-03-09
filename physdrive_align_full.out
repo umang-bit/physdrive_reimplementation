@@ -1,0 +1,318 @@
+==========================================
+SLURM_JOB_ID = 2578278
+SLURM_NODELIST = gnode106
+SLURM_JOB_GPUS = 0,1,2,3
+==========================================
+========================================
+PhysDrive FULL NIR → Align (FORCE REBUILD)
+Node: gnode106
+Start: Sat Feb 14 07:49:15 PM IST 2026
+========================================
+[PROGRESS] Align dirs: 0 | PNGs: 0 | Sat Feb 14 07:49:15 PM IST 2026
+[INFO] Total sessions to process: 283
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFY1/CT → 4303 frames
+[PROGRESS] Align dirs: 39 | PNGs: 255354 | Sat Feb 14 07:59:16 PM IST 2026
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMY1/AS → 9036 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMW3/AS → 9051 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMW3/BS → 9281 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFZ3/CT → 9061 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFW2/CT → 9072 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFY2/CT → 9081 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMY1/CS → 9050 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFH1/CT → 9108 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFY1/BT → 9039 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMY1/BS → 9054 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMH1/CT → 9085 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMW3/CS → 9042 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMY3/AS → 9220 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFZ2/BT → 9415 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMH1/BT → 9356 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFH1/AT → 9074 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMW4/AS → 9037 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFW2/AT → 9043 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMW4/BS → 9046 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFZ3/BT → 9731 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMW4/CS → 9119 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFY1/AT → 9019 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFW2/BT → 9936 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFZ2/CT → 9685 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFY2/AT → 9269 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFY2/BT → 9388 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFZ3/AT → 10246 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFZ2/AT → 9350 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMH1/AT → 9304 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFW1/CT → 10264 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMH2/BT → 10003 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFH1/BT → 10359 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFH2/CT → 10023 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFW1/BT → 11032 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFW1/AT → 11190 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFH2/AT → 11996 frames
+[PROGRESS] Align dirs: 75 | PNGs: 510856 | Sat Feb 14 08:09:19 PM IST 2026
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFY2/AS → 9231 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFY1/AS → 6169 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFH2/BT → 14536 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFH1/CS → 5438 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMY1/AT → 9061 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFY1/BS → 6842 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMW3/AT → 9215 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMY1/BT → 9436 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMY1/CT → 9194 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMW3/BT → 9463 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFZ2/BS → 7392 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMH1/AS → 9085 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMW3/CT → 9277 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFY1/CS → 9067 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFH2/AS → 9132 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMH2/BS → 9036 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFZ2/CS → 9212 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFH1/BS → 9039 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMW4/AT → 9573 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFW2/BS → 9032 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMY3/AT → 9301 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMH1/BS → 8210 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFZ3/BS → 9261 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFZ2/AS → 10173 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFZ3/AS → 9098 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFY2/CS → 9329 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFW2/AS → 9030 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFY2/BS → 9037 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFZ3/CS → 9729 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMH1/CS → 9628 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMW4/CT → 9940 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFW2/CS → 10289 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMH2/CT → 9144 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMW4/BT → 10670 frames
+[PROGRESS] Align dirs: 109 | PNGs: 767930 | Sat Feb 14 08:19:21 PM IST 2026
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFW1/AS → 9319 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFW1/CS → 9407 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFW1/BS → 10578 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFH2/BS → 9052 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMY3/BS → 9156 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMY3/CS → 9064 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMZ3/CS → 7866 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMZ3/BS → 7960 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFH1/CS → 8095 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMZ3/AS → 9084 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFH2/AS → 9049 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFH1/AS → 9092 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMZ4/CS → 9041 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFW1/AS → 9052 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFH2/CS → 9978 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMZ4/AS → 9344 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFH2/CS → 9040 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFH2/BS → 9605 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFW1/CS → 9040 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFH1/BS → 10174 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFW1/BS → 9038 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMZ4/BS → 9389 frames
+[PROGRESS] Align dirs: 131 | PNGs: 1037184 | Sat Feb 14 08:29:24 PM IST 2026
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFW2/BS → 9501 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFW2/AS → 9745 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMH1/CS → 7824 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFY2/AS → 9040 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFW2/CS → 9467 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFZ3/AS → 9037 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFY1/AS → 9032 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFY2/BS → 9085 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFY1/CS → 9757 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFZ4/BS → 9075 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMH1/BS → 9396 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMH1/AS → 9119 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFZ3/BS → 10262 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFZ3/CS → 9795 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFZ4/CS → 9561 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFZ4/AS → 10444 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFY1/BS → 11031 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMH2/BS → 8299 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFY2/CS → 11851 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMH2/AS → 10073 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMZ3/CT → 7479 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFH1/CT → 9228 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMY3/BT → 10203 frames
+[PROGRESS] Align dirs: 154 | PNGs: 1307418 | Sat Feb 14 08:39:28 PM IST 2026
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFH2/AT → 9156 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMZ3/AT → 9133 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMY3/CT → 9706 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFH1/AT → 8712 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMZ3/BT → 10040 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFH1/BT → 9442 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFW1/BT → 9747 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFW1/AT → 9753 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFW1/CT → 9206 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFW2/CT → 9150 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMH1/BT → 9075 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFZ3/AT → 9012 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFW2/AT → 10857 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMZ4/CT → 11240 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFH2/BT → 10605 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFY1/AT → 9318 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMZ4/AT → 10244 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFH2/CT → 10889 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMH1/AT → 9185 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMH2/CS → 10901 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFY1/CT → 10138 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFY2/AT → 11159 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFZ3/CT → 9586 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMH1/CT → 11908 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFW2/BT → 12886 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AMZ4/BT → 11633 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFY2/CT → 9441 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFZ4/BT → 12185 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFY1/BT → 9257 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFZ4/AT → 9756 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFZ3/BT → 11306 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMW1/BS → 6913 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMW1/AS → 9403 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFY2/BT → 12996 frames
+[PROGRESS] Align dirs: 189 | PNGs: 1578984 | Sat Feb 14 08:49:32 PM IST 2026
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMH2/BT → 10416 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFZ4/CT → 11860 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMH2/AT → 11334 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMW2/BS → 9046 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMW1/CS → 10470 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMW2/CS → 9524 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMW2/AS → 9835 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMY1/AS → 9284 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMY2/CS → 8758 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMY2/AS → 9058 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMY1/BS → 10769 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMZ1/AS → 9079 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMZ1/CS → 9497 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFH1/CT → 8443 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMY1/CS → 9358 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMY2/BS → 9142 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMZ1/BS → 9346 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMZ2/AS → 9137 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMH2/CT → 9172 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMZ2/CS → 9029 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFH2/CT → 9129 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFH1/AT → 9998 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMZ2/BT → 10641 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFW1/AT → 10318 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFH2/AT → 9330 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFH2/BT → 9688 frames
+[PROGRESS] Align dirs: 215 | PNGs: 1849118 | Sat Feb 14 08:59:38 PM IST 2026
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFW2/BT → 9285 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFW2/AT → 9167 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFY1/CT → 9332 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFW2/CT → 9517 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFW1/CT → 9916 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFY1/BT → 9700 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFW1/BT → 11140 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFY1/AT → 9471 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFH1/BT → 11559 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMY1/AT → 5503 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFY2/CT → 9780 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMW1/AT → 10958 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFY2/BT → 9919 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFY2/AT → 10252 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMW1/CT → 7800 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFZ1/AT → 9038 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMW1/BT → 11194 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMW2/BT → 10261 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMZ1/AT → 7515 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMW2/CT → 9046 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMW2/AT → 9321 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMY2/CT → 9049 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMZ1/CT → 9140 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFH2/AS → 9321 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMY2/AT → 9898 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMY1/BT → 9106 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFH1/AS → 9071 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMY2/BT → 9632 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFZ1/BT → 9236 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMZ1/BT → 9294 frames
+[PROGRESS] Align dirs: 243 | PNGs: 2119866 | Sat Feb 14 09:09:44 PM IST 2026
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFH1/BS → 9048 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFW1/BS → 9055 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFW1/AS → 9449 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFH2/BS → 8184 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMZ2/AT → 10057 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFZ1/CT → 9042 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMY1/CT → 11194 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFH2/CS → 9115 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFY1/AS → 9028 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFW2/AS → 8558 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFY2/AS → 9160 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFW2/BS → 9970 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFW1/CS → 9998 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFY1/BS → 9522 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFW2/CS → 10913 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFY1/CS → 11788 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFZ1/AS → 9039 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFY2/BS → 9060 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFZ1/BS → 9053 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFZ2/AT → 9914 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMH1/CT → 9182 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFZ2/BT → 9898 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFZ2/CT → 9520 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFY2/CS → 10040 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMH2/BT → 8280 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMH1/AT → 9910 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMH2/CT → 9075 frames
+[PROGRESS] Align dirs: 264 | PNGs: 2383639 | Sat Feb 14 09:19:50 PM IST 2026
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMH2/AT → 9575 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFH1/CS → 12960 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMW1/CT → 9088 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFZ1/CS → 8566 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMW1/AT → 9695 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMW1/BT → 9795 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMW2/CT → 8986 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMH1/BT → 11982 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMY1/CT → 9037 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMW2/AT → 9944 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMY1/AT → 10043 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMY1/BT → 9685 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMW2/BT → 10099 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMY2/BT → 9085 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFZ2/AS → 9238 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMY2/CT → 9642 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMZ2/BT → 8334 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMY2/AT → 10459 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMZ1/AT → 9294 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMZ1/CT → 9769 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMZ2/CT → 8631 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMZ2/AT → 9090 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMZ1/BT → 10664 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMH2/CS → 7554 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMH1/AS → 9057 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFZ2/BS → 10628 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMH2/AS → 9095 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMW2/AS → 9035 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFZ2/CS → 9997 frames
+[PROGRESS] Align dirs: 283 | PNGs: 2625476 | Sat Feb 14 09:29:58 PM IST 2026
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMW1/AS → 9152 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMW1/CS → 9591 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMH1/BS → 11676 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMH2/BS → 10750 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMY2/AS → 9607 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMW1/BS → 9917 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMY1/BS → 9043 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMY2/CS → 10007 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMW2/BS → 9552 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMY1/AS → 10439 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMY1/CS → 9838 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMH1/CS → 11540 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMZ2/BS → 8534 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMY2/BS → 9153 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMZ2/AS → 8353 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMZ1/BS → 9196 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMZ1/CS → 10487 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMZ1/AS → 7241 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMW2/CS → 9039 frames
+[DONE] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CMZ2/CS → 9752 frames
+[RUN] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFW1/BT
+[RUN] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFW1/CS
+[RUN] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMH1/CS
+[RUN] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BMH1/CT
+[RUN] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFW1/BT
+[RUN] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFW1/CS
+[RUN] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFZ3/AT
+[RUN] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/AFZ3/BS
+[RUN] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFY1/BS
+[RUN] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/BFY1/BT
+[RUN] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFY1/AT
+[RUN] /scratch/umang.tiwari/datasets/PhysDrive/PhysDrive(Publication)/CFY1/BS
+Alignment finished with status 0 at Sat Feb 14 09:32:09 PM IST 2026
+Holding node...
